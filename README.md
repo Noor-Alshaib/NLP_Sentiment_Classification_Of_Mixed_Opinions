@@ -2,7 +2,7 @@
 
 NLP course project (ARTI 452) — Option 2: Review Sentiment Analysis
 
-**Team:** [Ghina Alshehri], [Noor Alshaib], [Zainab Alkhadrawi]
+**Team:** Ghina Alshehri, Noor Alshaib, Zainab Alkhadrawi
 
 ## Overview
 The notebook accepts a movie review and returns **Positive** or **Negative**. It compares two methods:
