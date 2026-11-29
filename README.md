@@ -28,7 +28,7 @@ DistilBERT is more reliable on mixed-opinion reviews: Logistic Regression drops 
 ![Model comparison](figures/model_comparison.png)
 
 ## How to run
-1. Open `NLP_Project.ipynb` in **Google Colab**.
+1. Open `Sentiment_Classification_Of_Mixed_Opinions_Code.ipynb` in **Google Colab**.
 2. Select a GPU: *Runtime → Change runtime type → T4 GPU*.
 3. Upload `mixed_opinion_verification_updated.csv` to the notebook's folder (the Files panel on the left).
 4. Run *Runtime → Restart session and run all*.
@@ -40,7 +40,7 @@ To classify your own review, type it into the text box in the **Try It** section
 ## Files
 | File | Description |
 |---|---|
-| `NLP_Project.ipynb` | Main notebook: data preparation, both models, mixed-opinion detection, evaluation and Try It |
+| `Sentiment_Classification_Of_Mixed_Opinions_Code.ipynb` | Main notebook: data preparation, both models, mixed-opinion detection, evaluation and Try It |
 | `mixed_opinion_verification_updated.csv` | 100 flagged reviews with manual labels (required by the notebook) || `figures/` | Model comparison chart and confusion matrices |
 | `results/model_comparison.csv` | Accuracy and macro F1 for both models on each test set |
 
